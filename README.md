@@ -1,7 +1,7 @@
 # KNIME® - Email Processing Integration
 
 [![Jenkins](https://jenkins.knime.com/buildStatus/icon?job=knime-email%2Fmaster)](https://jenkins.knime.com/job/knime-email/job/master/)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=KNIME_knime-email&metric=coverage)](https://sonarcloud.io/summary/new_code?id=KNIME_knime-email)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=knime_knime-email&metric=coverage)](https://sonarcloud.io/summary/new_code?id=knime_knime-email)
 
 This repository is maintained by the [KNIME Core Development Team](mailto:ap-core@knime.com).
 
