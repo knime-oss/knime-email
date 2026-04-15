@@ -48,7 +48,7 @@
  */
 package org.knime.ext.exchange.connector;
 
-import org.knime.core.webui.node.dialog.defaultdialog.widget.Modification;
+import org.knime.node.parameters.modification.Modification;
 import org.knime.email.nodes.connector.EmailConnectorSettings;
 import org.knime.node.parameters.NodeParametersInput;
 

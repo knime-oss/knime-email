@@ -49,8 +49,8 @@
 package org.knime.email.nodes.mover;
 
 import org.knime.core.node.NodeFactory;
-import org.knime.core.webui.node.impl.WebUINodeConfiguration;
-import org.knime.core.webui.node.impl.WebUINodeFactory;
+import org.knime.node.parameters.legacy.nodeimpl.WebUINodeConfiguration;
+import org.knime.node.parameters.legacy.nodeimpl.WebUINodeFactory;
 import org.knime.email.port.EmailSessionPortObject;
 
 /**
