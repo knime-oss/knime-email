@@ -67,7 +67,6 @@ import org.knime.node.parameters.persistence.Persist;
  *
  * @author Bernd Wiswedel, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 final class EmailSenderNodeSettings implements NodeParameters {
 
     interface Sections {

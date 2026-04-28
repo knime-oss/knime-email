@@ -75,7 +75,6 @@ import org.knime.email.util.EmailNodeUtil;
 /**
  * Get email node model.
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public class EmailReaderNodeModel extends NodeModel {
 
     static final NodeLogger LOGGER = NodeLogger.getLogger(EmailReaderNodeModel.class);

@@ -62,7 +62,6 @@ import com.google.common.base.Strings;
  *
  * @author wiswedel
  */
-@SuppressWarnings("restriction")
 final class RecipientsSettings implements WidgetGroup, Persistable {
 
     /** (Weak) pattern for email addresses, should match...

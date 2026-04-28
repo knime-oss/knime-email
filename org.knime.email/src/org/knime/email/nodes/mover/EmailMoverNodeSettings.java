@@ -60,7 +60,6 @@ import org.knime.node.parameters.widget.choices.ChoicesProvider;
  *
  * @author Jasper Krauter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public final class EmailMoverNodeSettings implements NodeParameters {
 
     @Widget(title = "Source folder", description =

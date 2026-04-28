@@ -64,7 +64,6 @@ import org.knime.email.util.EmailNodeUtil;
 
 /**
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public class EmailMoverNodeModel extends WebUINodeModel<EmailMoverNodeSettings> {
 
     static final NodeLogger LOGGER = NodeLogger.getLogger(EmailMoverNodeModel.class);

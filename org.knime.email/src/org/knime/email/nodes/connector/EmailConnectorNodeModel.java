@@ -82,7 +82,6 @@ import org.knime.email.session.EmailSessionKey.OptionalBuilder;
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  * @param <S> {@link EmailConnectorSettings} implementation
  */
-@SuppressWarnings("restriction")
 public class EmailConnectorNodeModel<S extends EmailConnectorSettings> extends NodeModel {
 
     private UUID m_cacheId;

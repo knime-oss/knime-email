@@ -56,7 +56,6 @@ import org.knime.node.parameters.NodeParametersInput;
  * GMail Connector settings class.
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 @Modification(EmailConnectorSettings.ChangeAdvancedAnnotation.class)
 public class GmailConnectorSettings extends EmailConnectorSettings {
 

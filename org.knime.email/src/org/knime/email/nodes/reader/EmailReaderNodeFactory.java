@@ -76,7 +76,6 @@ import org.xml.sax.SAXException;
 /**
  * {@link NodeFactory} for the Get Email node, which retrieves emails.
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public final class EmailReaderNodeFactory extends ConfigurableNodeFactory<EmailReaderNodeModel> implements NodeDialogFactory {
 
     static final String OUTPUT_ATTACH_PORT_GROUP = "Attachments";

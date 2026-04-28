@@ -71,7 +71,6 @@ import org.knime.email.port.EmailSessionPortObject;
  *
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 public class GmailConnectorNodeFactory extends ConfigurableNodeFactory<EmailConnectorNodeModel<GmailConnectorSettings>>
 implements NodeDialogFactory {
 

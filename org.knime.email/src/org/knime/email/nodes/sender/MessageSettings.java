@@ -96,7 +96,6 @@ import org.knime.node.parameters.widget.text.RichTextInputWidget;
  *
  * @author wiswedel
  */
-@SuppressWarnings("restriction")
 final class MessageSettings implements NodeParameters {
 
     public static final class ReportIsConnected implements EffectPredicateProvider {

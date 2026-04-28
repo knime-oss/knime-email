@@ -71,7 +71,6 @@ import org.knime.email.port.EmailSessionPortObject;
  *
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 public class MicrosoftExchangeConnectorNodeFactory
 extends ConfigurableNodeFactory<EmailConnectorNodeModel<MicrosoftExchangeConnectorSettings>>
 implements NodeDialogFactory {

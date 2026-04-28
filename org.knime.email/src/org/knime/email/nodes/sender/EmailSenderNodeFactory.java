@@ -70,7 +70,6 @@ import org.knime.email.port.EmailSessionPortObject;
  *
  * @author wiswedel
  */
-@SuppressWarnings("restriction")
 public final class EmailSenderNodeFactory extends ConfigurableNodeFactory<EmailSenderNodeModel>
     implements NodeDialogFactory {
 

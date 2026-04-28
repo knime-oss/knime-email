@@ -56,7 +56,6 @@ import org.knime.node.parameters.NodeParametersInput;
  * Settings class.
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 @Modification(EmailConnectorSettings.ChangeAdvancedAnnotation.class)
 public class MicrosoftExchangeConnectorSettings extends EmailConnectorSettings {
 

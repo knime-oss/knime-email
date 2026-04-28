@@ -74,7 +74,6 @@ import org.knime.node.parameters.widget.number.NumberInputWidgetValidation.MinVa
  *
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public final class EmailReaderNodeSettings implements NodeParameters {
 
     public enum MessageSeenStatus {

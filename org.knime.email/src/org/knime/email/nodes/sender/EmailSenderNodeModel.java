@@ -76,7 +76,6 @@ import org.knime.email.util.EmailNodeUtil;
  *
  * @author Bernd Wiswedel
  */
-@SuppressWarnings("restriction")
 final class EmailSenderNodeModel extends NodeModel implements FlowVariableProvider {
 
     private EmailSenderNodeSettings m_settings = new EmailSenderNodeSettings();

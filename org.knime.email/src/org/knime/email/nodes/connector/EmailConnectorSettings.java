@@ -95,7 +95,6 @@ import org.knime.node.parameters.widget.text.TextInputWidgetValidation.PatternVa
  *
  * @author Tobias Koetter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction")
 public class EmailConnectorSettings implements NodeParameters {
 
 

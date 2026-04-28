@@ -59,7 +59,6 @@ import org.knime.email.port.EmailSessionPortObject;
  *
  * @author Jasper Krauter, KNIME GmbH, Konstanz, Germany
  */
-@SuppressWarnings("restriction") // New Node UI is not yet API
 public final class EmailMoverNodeFactory extends WebUINodeFactory<EmailMoverNodeModel> {
 
     private static final WebUINodeConfiguration CONFIG = WebUINodeConfiguration.builder()//
