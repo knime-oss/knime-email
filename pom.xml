@@ -80,6 +80,11 @@
             <url>${knime.cef.p2}</url>
         </repository>
         <repository>
+            <id>p2-knime-executor-browser-service</id>
+            <layout>p2</layout>
+            <url>${knime.executor.browser.service.p2}</url>
+        </repository>
+        <repository>
             <id>p2-knime-expressions</id>
             <layout>p2</layout>
             <url>${knime.expressions.p2}</url>
