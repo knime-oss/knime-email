@@ -17,6 +17,8 @@ try {
     workflowTests.runTests(
         dependencies: [
             repositories: [
+                "knime-executor-browser-service",
+                "knime-executor-remote-services",
                 "knime-credentials-base",
                 "knime-gateway",
                 "knime-base", 
